@@ -32,7 +32,7 @@ export function SidingSection() {
 
         <div className="relative h-72 md:absolute md:inset-y-0 md:left-0 md:h-auto md:w-1/2">
           <Image
-            src="/images/img88.jpg"
+            src="/images/siding.webp"
             alt="Home exterior with new blue horizontal siding and stone base"
             fill
             sizes="(min-width: 768px) 50vw, 100vw"

@@ -30,7 +30,7 @@ export function WindowsSection() {
 
         <div className="relative h-72 md:absolute md:inset-y-0 md:right-0 md:h-auto md:w-1/2">
           <Image
-            src="/images/img73.jpg"
+            src="/images/windows.webp"
             alt="Bright room with three new white double-hung windows"
             fill
             sizes="(min-width: 768px) 50vw, 100vw"

@@ -7,7 +7,7 @@ export async function submitToWeb3Forms(
 ): Promise<Web3FormsResponse> {
   const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
   if (!accessKey) {
-    throw new Error("Missing NEXT_PUBLIC_WEB3FORMS_KEY in .env.local");
+    throw new Error("Missing NEXT_PUBLIC_WEB3FORMS_KEY in ..env.local");
   }
 
   formData.append("access_key", accessKey);

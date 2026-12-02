@@ -3,15 +3,16 @@ import { CtaButtons } from "./CtaButtons";
 
 export function Hero() {
   return (
-    <section className="relative isolate flex min-h-[560px] items-center overflow-hidden md:min-h-[640px]">
-      <Image
-        src="/images/img64.jpg"
-        alt="Two-story home with blue siding and new windows at dusk"
-        fill
-        priority
-        sizes="100vw"
-        className="-z-20 object-cover"
-      />
+    <section className="relative isolate flex min-h-[680px] items-center overflow-hidden md:min-h-[780px] lg:min-h-[calc(100svh_-_125px)]">
+        <Image
+            src="/images/hero.webp"
+            alt="Two-story home with blue siding and new windows at dusk"
+            fill
+            priority
+            sizes="(max-width: 1023px) 1400px, 100vw"
+            quality={85}
+            className="-z-20 object-cover object-[65%_center] lg:object-center"
+        />
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-black/75 via-black/40 to-transparent" />
 
       <div className="mx-auto w-full max-w-6xl px-6 py-24">
