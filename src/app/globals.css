@@ -18,3 +18,8 @@ html {
     scroll-behavior: auto;
   }
 }
+
+/* Bloquea el scroll de la página mientras el popup está abierto */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
